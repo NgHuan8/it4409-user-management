@@ -363,8 +363,7 @@
     <div id="root"></div>
 
     <script type="text/babel">
-      // TODO: thay bằng link backend sau khi deploy
-      const PROD_API = "https://THAY-LINK-BACKEND";
+      const PROD_API = "https://it4409-user-management-6e56.onrender.com";
       const isLocal = ["localhost", "127.0.0.1", ""].includes(location.hostname);
       const API_URL = `${isLocal ? "http://localhost:3001" : PROD_API}/api/users`;
 

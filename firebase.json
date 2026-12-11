@@ -1,0 +1,7 @@
+{
+  "hosting": {
+    "site": "it4409-users-20235338",
+    "public": "frontend",
+    "ignore": ["**/.*"]
+  }
+}
